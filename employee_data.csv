@@ -1,0 +1,16 @@
+Employee_ID,Name,Department,Age,Salary,Experience,City
+101,Amit,IT,25,45000,2,Delhi
+102,Priya,HR,29,52000,5,Mumbai
+103,Rahul,Finance,31,61000,7,Pune
+104,Neha,IT,27,48000,3,Bangalore
+105,Vikas,Sales,35,70000,10,Delhi
+106,Pooja,HR,26,50000,4,Chennai
+107,Rohan,Finance,30,65000,8,Hyderabad
+108,Sneha,Sales,28,55000,5,Mumbai
+109,Karan,IT,32,72000,9,Pune
+110,Anjali,Marketing,24,43000,1,Delhi
+111,Arjun,Marketing,29,57000,5,Bangalore
+112,Meera,Sales,33,68000,9,Chennai
+113,Nikhil,Finance,36,75000,11,Delhi
+114,Ritu,HR,27,51000,4,Hyderabad
+115,Sumit,IT,34,78000,12,Mumbai
